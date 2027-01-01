@@ -1,17 +1,15 @@
 [![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)](https://ivys-portfolio.netlify.app)
 <h1 align="center">Hi 👋, I'm Victory Icha</h1>
-<h3 align="center">A passionate frontend developer from Nigeria</h3>
+<h3 align="center">A passionate software developer</h3>
 <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ivylegend&label=Profile%20views&color=0e75b6&style=flat" alt="ivylegend" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ivylegend" alt="ivylegend" /></a> </p>
 
-- 🌱 I’m currently learning **React Native**
+- 👯 I’m looking to collaborate on **web and mobile apps**
 
-- 👯 I’m looking to collaborate on **frontend aspect of any project**
-
-- 👨‍💻 All of my projects are available at [(https://icha-portfolio.vercel.app/]
+- 👨‍💻 All of my projects are available at [(https://icha.ng/]
 
 - 💬 Ask me about **React, Nextjs**
 
